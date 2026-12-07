@@ -1,0 +1,84 @@
+# Nebruma presets for git-delta (generated from @nebruma/palette v0.1.0)
+# Include this file from ~/.gitconfig and set [delta] features = nebruma-dark (or nebruma-light).
+
+[delta "nebruma-dark"]
+	blame-palette = "#0d0c16 #0a0911 #16141f #1f1c2c"
+	commit-decoration-style = "#4a4462 box ul"
+	commit-style = "#ffc263 bold"
+	dark = true
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-decoration-style = "#a6adff ul"
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#a6adff bold"
+	hunk-header-decoration-style = "#2b273b box"
+	hunk-header-file-style = "#a6adff"
+	hunk-header-line-number-style = "#ffc263 bold"
+	hunk-header-style = "file line-number syntax"
+	line-numbers = true
+	line-numbers-left-style = "#4a4462"
+	line-numbers-minus-style = "#ff5c7a"
+	line-numbers-plus-style = "#6cf2b8"
+	line-numbers-right-style = "#4a4462"
+	line-numbers-zero-style = "#4a4462"
+	map-styles = "bold purple => syntax #2a1b39, bold blue => syntax #1d233b, bold cyan => syntax #102f39, bold yellow => syntax #342922"
+	merge-conflict-begin-symbol = ~
+	merge-conflict-end-symbol = ~
+	merge-conflict-ours-diff-header-decoration-style = "#22e6f2 box"
+	merge-conflict-ours-diff-header-style = "#22e6f2 bold"
+	merge-conflict-theirs-diff-header-decoration-style = "#e57cf8 box"
+	merge-conflict-theirs-diff-header-style = "#e57cf8 bold"
+	minus-emph-style = "syntax #512232"
+	minus-empty-line-marker-style = "normal #2f1724"
+	minus-non-emph-style = "syntax #2f1724"
+	minus-style = "syntax #2f1724"
+	plus-emph-style = "syntax #284c43"
+	plus-empty-line-marker-style = "normal #1a2c2d"
+	plus-non-emph-style = "syntax #1a2c2d"
+	plus-style = "syntax #1a2c2d"
+	syntax-theme = "Nebruma Dark"
+	whitespace-error-style = "#07060c #ff5c7a"
+	zero-style = "syntax"
+
+[delta "nebruma-light"]
+	blame-palette = "#f5f3fa #ece9f3 #ebe8f3 #dfdbea"
+	commit-decoration-style = "#9f99b4 box ul"
+	commit-style = "#935c00 bold"
+	light = true
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-decoration-style = "#6a4cd8 ul"
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#6a4cd8 bold"
+	hunk-header-decoration-style = "#cfcadf box"
+	hunk-header-file-style = "#6a4cd8"
+	hunk-header-line-number-style = "#935c00 bold"
+	hunk-header-style = "file line-number syntax"
+	line-numbers = true
+	line-numbers-left-style = "#9f99b4"
+	line-numbers-minus-style = "#c81a48"
+	line-numbers-plus-style = "#06784f"
+	line-numbers-right-style = "#9f99b4"
+	line-numbers-zero-style = "#9f99b4"
+	map-styles = "bold purple => syntax #e4d4f1, bold blue => syntax #d5daf3, bold cyan => syntax #cedee6, bold yellow => syntax #e5dbd2"
+	merge-conflict-begin-symbol = ~
+	merge-conflict-end-symbol = ~
+	merge-conflict-ours-diff-header-decoration-style = "#00727c box"
+	merge-conflict-ours-diff-header-style = "#00727c bold"
+	merge-conflict-theirs-diff-header-decoration-style = "#b0249f box"
+	merge-conflict-theirs-diff-header-style = "#b0249f bold"
+	minus-emph-style = "syntax #e8b6c8"
+	minus-empty-line-marker-style = "normal #efd5e1"
+	minus-non-emph-style = "syntax #efd5e1"
+	minus-style = "syntax #efd5e1"
+	plus-emph-style = "syntax #b2d1ca"
+	plus-empty-line-marker-style = "normal #d4e2e2"
+	plus-non-emph-style = "syntax #d4e2e2"
+	plus-style = "syntax #d4e2e2"
+	syntax-theme = "Nebruma Light"
+	whitespace-error-style = "#e4e1ec #c81a48"
+	zero-style = "syntax"
