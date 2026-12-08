@@ -2,7 +2,7 @@
 
 # Nebruma for bat and delta
 
-A dark, vibrant space colour scheme for [`bat`](https://github.com/sharkdp/bat) and [`git-delta`](https://github.com/dandavison/delta), with a light flavour. Generated from [`@nebruma/palette`](../palette) with comprehensive TextMate syntax and diff scopes plus ready-to-include `git-delta` presets.
+A dark, vibrant space colour scheme for [`bat`](https://github.com/sharkdp/bat) and [`git-delta`](https://github.com/dandavison/delta), with a light flavour. Generated from [`@nebruma/palette`](https://github.com/nebruma/palette) with comprehensive TextMate syntax and diff scopes plus ready-to-include `git-delta` presets.
 
 | Flavour | Appearance | `bat` theme | `git-delta` feature |
 | --- | --- | --- | --- |
