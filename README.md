@@ -30,11 +30,15 @@ Verify that both flavours appear in `bat --list-themes`, then set the default in
 
 ### git-delta
 
-Install the `bat` themes above (which `delta` shares), then include `nebruma.gitconfig` in `~/.gitconfig` and activate your preferred feature:
+Install the `bat` themes above (which `delta` shares). Then clone this repository, include `nebruma.gitconfig` in `~/.gitconfig` and activate your preferred feature:
+
+```sh
+git clone https://github.com/nebruma/bat ~/.local/share/nebruma/bat
+```
 
 ```ini
 [include]
-    path = ~/git/nebruma/bat/nebruma.gitconfig
+    path = ~/.local/share/nebruma/bat/nebruma.gitconfig
 
 [delta]
     features = nebruma-dark
